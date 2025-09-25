@@ -1,0 +1,28 @@
+/* src/index.css */
+
+body, html, #root, .app-container {
+  height: 100%;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background:
+    linear-gradient(rgba(155, 255, 47, 0.6), rgba(206, 15, 15, 0.7)),
+    url('/modal-image.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+h1 {
+  font-weight: 700;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.submitted-data {
+  background-color: rgba(255, 255, 255, 0.85) !important;
+}
+
+button {
+  transition: box-shadow 0.3s ease;
+}
+
+button:hover {
+  box-shadow: 0 4px 20px rgba(0, 123, 255, 0.6);
+}
